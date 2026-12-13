@@ -20,5 +20,5 @@ export class HomeComponent {
     {name:'Herramientas',items:'Docker · Git · GitLab · Postman · Selenium'},
     {name:'Despliegue',items:'Vercel · PythonAnywhere · Render'}
   ];
-  certifications = ['Scrum Foundation — CertiProf, 2024','Gestión de Proyectos y Metodología Ágil — Santander, 2024','Oracle SQL/PLSQL — 2024','Introducción a Python — Coursera, 2023','Claude Code — Anthropic'];
+  certifications = ['Scrum Foundation — CertiProf, 2024','Gestión de Proyectos y Metodología Ágil — Santander, 2024','Oracle SQL/PLSQL — 2024','Introducción a Python — Coursera, 2023','Claude Code — Anthropic','Prompt Engineering — Platzi'];
 }
